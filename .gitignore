@@ -1,0 +1,14 @@
+# The filled-in company layer. These two files are the only place in the repo where your actual
+# positioning, prospects, and team live. They are ignored on purpose so that a fork, a clone, or a
+# careless `git add -A` cannot publish them. Only the .TEMPLATE versions are tracked.
+_shared/roster.md
+_shared/house-voice.md
+
+# Working files. Real cards contain real customer information and do not belong in a public repo.
+cases/
+*.local.md
+
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
