@@ -1,4 +1,4 @@
-# 01_prospect_qualifier — examples
+# 01_prospect_qualifier: examples
 
 Three interactions: a clean qualification, a disqualification done properly, and one that looked
 qualified until the decision-access question.

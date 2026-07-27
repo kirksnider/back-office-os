@@ -1,4 +1,4 @@
-# 00_orchestrator — handoff
+# 00_orchestrator: handoff
 
 ## What I receive
 

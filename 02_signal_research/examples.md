@@ -1,4 +1,4 @@
-# 02_signal_research — examples
+# 02_signal_research: examples
 
 Three interactions: a brief that found the real story, a brief whose honest answer was "no signal",
 and one where research killed the deal early, which is a win.

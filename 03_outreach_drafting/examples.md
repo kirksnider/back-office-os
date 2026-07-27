@@ -1,4 +1,4 @@
-# 03_outreach_drafting — examples
+# 03_outreach_drafting: examples
 
 Three interactions: a first touch that passes the swap test, a draft handed back for being too thin,
 and a hard message on the softest dial.

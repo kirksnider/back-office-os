@@ -1,4 +1,4 @@
-# 03_outreach_drafting — rules
+# 03_outreach_drafting: rules
 
 ## Before writing anything
 

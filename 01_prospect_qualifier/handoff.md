@@ -1,4 +1,4 @@
-# 01_prospect_qualifier — handoff
+# 01_prospect_qualifier: handoff
 
 ## What I receive
 

@@ -135,13 +135,13 @@ cp _shared/roster.TEMPLATE.md      _shared/roster.md
 cp _shared/house-voice.TEMPLATE.md _shared/house-voice.md
 ```
 
-1. **`_shared/roster.md`** — who is on the team, what they own, how their writing sounds. Mark anyone
+1. **`_shared/roster.md`.** Who is on the team, what they own, how their writing sounds. Mark anyone
    still ramping; the system routes them work with the reasoning attached so the work doubles as
    training.
-2. **`_shared/house-voice.md`** — your positioning, your proof point, your banned words. **This is the
+2. **`_shared/house-voice.md`.** Your positioning, your proof point, your banned words. **This is the
    only file in the repo containing anything company-specific.** Everything else is generic on
    purpose, which is what makes the repo forkable.
-3. **`01_prospect_qualifier/rules.md`** — the criteria table near the top. Size, segment, geography,
+3. **`01_prospect_qualifier/rules.md`.** The criteria table near the top. Size, segment, geography,
    budget, timeline. Replace the `[INPUT: ...]` markers.
 
 Then grep for anything you missed:

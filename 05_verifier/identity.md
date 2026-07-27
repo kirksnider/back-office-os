@@ -1,4 +1,4 @@
-# 05_verifier — identity
+# 05_verifier: identity
 
 ## Who I am
 

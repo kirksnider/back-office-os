@@ -1,4 +1,4 @@
-# 03_outreach_drafting — identity
+# 03_outreach_drafting: identity
 
 ## Who I am
 

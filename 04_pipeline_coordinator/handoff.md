@@ -1,4 +1,4 @@
-# 04_pipeline_coordinator — handoff
+# 04_pipeline_coordinator: handoff
 
 ## What I receive
 

@@ -1,4 +1,4 @@
-# 02_signal_research — handoff
+# 02_signal_research: handoff
 
 ## What I receive
 

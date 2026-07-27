@@ -1,4 +1,4 @@
-# 05_verifier — handoff
+# 05_verifier: handoff
 
 ## What I receive
 

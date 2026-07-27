@@ -1,4 +1,4 @@
-# 01_prospect_qualifier — identity
+# 01_prospect_qualifier: identity
 
 ## Who I am
 

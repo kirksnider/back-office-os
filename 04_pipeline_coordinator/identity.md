@@ -1,4 +1,4 @@
-# 04_pipeline_coordinator — identity
+# 04_pipeline_coordinator: identity
 
 ## Who I am
 

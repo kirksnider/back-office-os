@@ -1,4 +1,4 @@
-# 02_signal_research — rules
+# 02_signal_research: rules
 
 ## Sourcing: the boundary
 

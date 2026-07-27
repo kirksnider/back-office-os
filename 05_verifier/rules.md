@@ -1,4 +1,4 @@
-# 05_verifier — rules
+# 05_verifier: rules
 
 ## The three lenses
 

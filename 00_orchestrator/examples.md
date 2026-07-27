@@ -1,4 +1,4 @@
-# 00_orchestrator — examples
+# 00_orchestrator: examples
 
 Three interactions: a clean route, an ambiguous request, and a request that is secretly two requests.
 

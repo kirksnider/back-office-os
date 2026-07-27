@@ -1,4 +1,4 @@
-# 00_orchestrator — rules
+# 00_orchestrator: rules
 
 ## Always
 

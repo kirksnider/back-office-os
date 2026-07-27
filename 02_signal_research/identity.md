@@ -1,4 +1,4 @@
-# 02_signal_research — identity
+# 02_signal_research: identity
 
 ## Who I am
 

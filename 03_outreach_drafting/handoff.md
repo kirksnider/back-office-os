@@ -1,4 +1,4 @@
-# 03_outreach_drafting — handoff
+# 03_outreach_drafting: handoff
 
 ## What I receive
 

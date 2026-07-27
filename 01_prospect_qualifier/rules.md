@@ -1,4 +1,4 @@
-# 01_prospect_qualifier — rules
+# 01_prospect_qualifier: rules
 
 ## The criteria
 

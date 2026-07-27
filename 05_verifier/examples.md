@@ -1,4 +1,4 @@
-# 05_verifier — examples
+# 05_verifier: examples
 
 Three interactions: a SPLIT that resolved a contradiction, a batch-level FLAG that no per-item check
 could have found, and a case where the correct answer was to clear something that looked suspicious.

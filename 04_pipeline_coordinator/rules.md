@@ -1,4 +1,4 @@
-# 04_pipeline_coordinator — rules
+# 04_pipeline_coordinator: rules
 
 ## The batch rule
 

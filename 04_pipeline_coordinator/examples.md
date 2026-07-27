@@ -1,4 +1,4 @@
-# 04_pipeline_coordinator — examples
+# 04_pipeline_coordinator: examples
 
 Three interactions: a batch that failed validation and was stopped, a hold handled correctly, and a
 risk flag raised early enough to matter.
